@@ -1,0 +1,2 @@
+# Dimar-ai
+Hanya hiburan
